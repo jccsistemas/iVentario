@@ -1,0 +1,52 @@
+# Delphi / C++ Builder
+*.fdb
+*.dcu
+*.dpu
+*.o
+*.obj
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.so
+*.drc
+*.map
+*.local
+__history/
+*.identcache
+*.stat
+Win32/
+Win64/
+*.rsm
+*.tds
+*.dof
+*.cfg
+*.ddp
+*.~*
+ApiServer.ini
+
+# Node / React Native / Expo
+node_modules/
+.expo/
+dist/
+build/
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs e uploads (dados locais)
+logs/
+uploads/
